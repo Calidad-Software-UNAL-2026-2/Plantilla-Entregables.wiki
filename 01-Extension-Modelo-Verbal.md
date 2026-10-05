@@ -7,7 +7,6 @@
 ## Funcionalidad adicional propuesta por el equipo
 
 _(redactar en lenguaje natural, mismo nivel de formalidad que el modelo verbal)_
-Voy a hacer un cambio previo a volver a ejecutar los scripts en terminal para revisar si se borran los cambios o no
 
 ## Requisito de calidad asociado
 
